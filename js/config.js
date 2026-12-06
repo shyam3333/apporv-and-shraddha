@@ -148,9 +148,8 @@ window.WEDDING_CONFIG = {
   ],
 
   // ---- Background music -----------------------------------------------
-  // Drop a royalty-free mp3 at assets/audio/music.mp3 (see the README in
-  // that folder for free/legal sources). The toggle button works fine even
-  // before the file exists - it just won't produce sound yet.
+  // Song: "Sahiba". music.mp3 is already trimmed to begin 20 seconds into
+  // the original track, so it starts there and every loop does too.
   audio: {
     src: "assets/audio/music.mp3"
   },
