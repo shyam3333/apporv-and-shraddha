@@ -35,6 +35,17 @@
   }
   bindText(document, CONFIG);
 
+  // invitation lines on the family page ("&" kept upright & clear)
+  (function renderHostInvitation() {
+    const h = CONFIG.hostInvitation;
+    if (!h) return;
+    const amp = (t) => String(t).replace(/&/g, '<span class="amp-upright">&amp;</span>');
+    const set = (id, html) => { const el = document.getElementById(id); if (el) el.innerHTML = html; };
+    set("hostIntro", amp(h.intro || ""));
+    set("hostNames", (h.hosts || []).map((n) => `<p>${styledAmpersand(n)}</p>`).join(""));
+    set("hostRequest", amp(h.request || ""));
+  })();
+
   // The grandparent lines ("(Grandson of ... & Late Smt. ...)") are
   // italic (.couple-grandparent), and Cormorant Garamond's italic "&" is
   // a swash form that doesn't read clearly either - just cancel the

@@ -39,6 +39,16 @@ window.WEDDING_CONFIG = {
     bridePlace: "Place: Gorakhpur"
   },
 
+  // ---- Invitation lines on the family page (under "ॐ गणेशाय नमः") ----
+  hostInvitation: {
+    intro: "With new dreams & desires, bride and groom are stepping into a new beginning of married life",
+    hosts: [
+      "Mrs. Manjul Krishna & Mr. Rajeev Krishna",
+      "Mrs. Archana Krishna & Mr. Prabhat Krishna"
+    ],
+    request: "solicit your gracious presence on the auspicious occasion of the wedding ceremony of their beloved"
+  },
+
   // ---- Cover / intro text --------------------------------------------
   coverHashtag: "#VasuKiMuskaan",
   coverInviteLine: "The Krishna Family invite you and your family to celebrate the auspicious wedding of Apporv and Shraddha.",
